@@ -1,0 +1,11 @@
+import random
+randomnumber=random.randint(1,10)
+guess=int(input("Guess a number"))
+while guess != randomnumber:
+  if guess<randomnumber:
+   print("wrong Guess! Guess a high value ")
+  else :
+   print("Correct guess")
+  guess=int(input("Guess a number"))
+else :
+  print("correct guess ")

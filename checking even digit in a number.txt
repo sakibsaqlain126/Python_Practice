@@ -1,0 +1,11 @@
+for num in range(1000, 3001):
+    n = num
+    all_even = True
+    while n > 0:
+        digit = n % 10
+        if digit % 2 != 0:
+            all_even = False
+            break
+        n //= 10
+    if all_even:
+        print(num, end=" ")
